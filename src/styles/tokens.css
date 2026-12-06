@@ -1,0 +1,26 @@
+:root {
+  /* Brand palette */
+  --midnight: #080b14;
+  --navy: #111b2e;
+  --violet: #6557ff;
+  --ice: #29b6f6;
+  --silver: #e9edf5;
+  /* Derived: muted text keeps well above 4.5:1 on midnight and navy. */
+  --muted: #a3aec4;
+  --line: rgba(233, 237, 245, 0.13);
+  --error: #ff9bab;
+  /* White on the brand violet is 4.8:1; used for filled buttons. */
+  --on-violet: #ffffff;
+
+  --font: 'Archivo Variable', system-ui, sans-serif;
+  --text-sm: 0.875rem;
+  --text: 1.0625rem;
+  --text-lg: clamp(1.125rem, 1.6vw, 1.375rem);
+  --text-h3: clamp(1.35rem, 2.4vw, 2rem);
+
+  --gutter: clamp(1.25rem, 5vw, 5rem);
+  --section: clamp(5.5rem, 12vw, 10rem);
+  --radius: 14px;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --nav-h: 4.75rem;
+}
